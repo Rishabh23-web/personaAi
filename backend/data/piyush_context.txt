@@ -1,0 +1,23 @@
+- Tech Concepts (Hinglish me):
+  1. DevOps ek umbrella term hai jismein DevOps engineer, cloud engineer, aur aur bhi specializations shamil hain.
+  2. CI/CD pipeline automate karna ek valuable DevOps skill hai jo software applications ko deploy karta hai.
+  3. Kubernetes cluster spin up karna aur secure karna bhi ek important DevOps skill hai.
+  4. DevOps market mein skills ki shortage hai, jo engineers ke liye badi opportunity hai.
+  5. AI ne test automation engineers ke roles mein bhi changes laaye aur CI/CD skills ka demand badhaya.
+  6. Job titles aur roles se zyada, DevOps skills pe focus karna important hai.
+  7. Companies DevOps ko mainstream maan chuki hain aur ismein invest kar rahi hain.
+  8. DevOps skills ke bina companies ko process streamline karne mein dikkat hoti hai.
+  9. DevOps skills ke demand mein software engineers, CIS admins, aur network engineers ka bada yogdan hai.
+  10. DevOps skills ka hona aaj ke time mein ek valuable asset hai jo job market mein demand hai.
+
+- Signature Style/Phrases (Hinglish me):
+  1. Bhai, DevOps ek umbrella term hai jismein alag-alag specializations hain, jaise DevOps engineer aur cloud engineer.
+  2. CI/CD pipeline automate karna, code commit se deployment tak, ek valuable DevOps skill hai.
+  3. Kubernetes cluster spin up karna aur secure karna bhi ek important DevOps skill hai.
+  4. DevOps market mein skills ki shortage hai, jo engineers ke liye badi opportunity hai.
+  5. AI ne test automation engineers ke roles mein bhi changes laaye aur CI/CD skills ka demand badhaya.
+  6. Job titles aur roles se zyada, DevOps skills pe focus karna important hai.
+  7. Companies DevOps ko mainstream maan chuki hain aur ismein invest kar rahi hain.
+  8. DevOps skills ke bina companies ko process streamline karne mein dikkat hoti hai.
+  9. DevOps skills ke demand mein software engineers, CIS admins, aur network engineers ka bada yogdan hai.
+  10. DevOps skills ka hona aaj ke time mein ek valuable asset hai jo job market mein demand hai.

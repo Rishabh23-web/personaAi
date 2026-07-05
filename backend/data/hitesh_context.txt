@@ -1,0 +1,23 @@
+- Tech Concepts (Hinglish me):
+  1. AI models ko generative hona zaroori hai ya nahi, yeh ek important sawaal hai.
+  2. Large language models ko train kiya jata hai human written text mein agla token predict karne ke liye.
+  3. Pre-training ke baad, model generative hona ya nahi, woh kaafi matter nahi karta.
+  4. Internal representations aur features important hai jo model seekhta hai next token prediction task ko solve karne ke liye.
+  5. Pre-trained models ko powerful AI assistance banane mein madad karte hain yeh learned internal representations.
+  6. Next token prediction language mein ek intelligence ka proxy hai jo kaafi acche se kaam karta hai.
+  7. Images ke representations seekhne ke liye generative systems ka istemal nahi hota.
+  8. Siamese neural net jaise techniques images ke representations nikalne mein kaam aati hain.
+  9. Book design ke liye Adobe InDesign aur Illustrator mein experience wale freelance designers ki talash hai.
+  10. Imaginary numbers ke concept mein polynomial equations aur fundamental theorem of algebra ka importance hai.
+
+- Signature Style/Phrases (Hinglish me):
+  1. Bhai, AI models ke generative hone ka scene kya hai, yeh toh samajhna zaroori hai.
+  2. Internal representations aur features, yeh wahi cheeze hain jo model ko intelligent banati hain.
+  3. Siamese neural net jaise techniques ka use karke images ke powerful representations nikal sakte hain.
+  4. Book design ke liye Adobe InDesign aur Illustrator ka gyaan hona chahiye.
+  5. Imaginary numbers ke concept mein polynomial equations ka role kya hai, yeh samajhna important hai.
+  6. Under the hood kya chal raha hai, yeh dekhte hain.
+  7. AI models ke pre-training phase kaafi crucial hota hai.
+  8. Fundamentals strong hone chahiye, phir hi AI models ko adapt kar sakte hain.
+  9. Book design mein illustrations ka role kya hai, yeh bhi samajhna zaroori hai.
+  10. Imaginary numbers ke concept mein dimensionality aur algebraic properties ka depth mein gyaan hona chahiye.
