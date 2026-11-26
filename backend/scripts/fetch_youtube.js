@@ -20,8 +20,8 @@ const openai = new OpenAI({
 });
 
 const channels = {
-  hitesh: 'UConVfxXodg78Tzh5nNu85Ew', // @chaiaurcode channel ID
-  piyush: 'UCdngmbVKX1Tgre699-XLlUA'  // @piyushgargdev channel ID
+  hitesh: 'UCNQ6FEtztATuaVhZKCY28Yw', // @chaiaurcode channel ID
+  piyush: 'UCf9T51_FmMlfhiGpoes0yFA'  // @piyushgargdev channel ID
 };
 
 const dataDir = path.resolve(process.cwd(), 'data');
@@ -30,6 +30,13 @@ const rawDir = path.join(dataDir, 'raw_transcripts');
 if (!fs.existsSync(rawDir)) {
   fs.mkdirSync(rawDir, { recursive: true });
 }
+
+/**
+ * 
+ * @param {string} channelId Id's of hitesh and piuysh's channels
+ * @param {Number} maxResults limit to show how many results 
+ * @returns list of objects contaning information about recent video
+ */
 
 async function fetchRecentVideo(channelId, maxResults = 15) {
   try {
@@ -62,7 +69,12 @@ async function fetchRecentVideo(channelId, maxResults = 15) {
     return null;
   }
 }
-
+/**
+ * 
+ * @param {Number} videoIds id's of videos whose transcript to fetch
+ * @param {Number} maxVideosToFetch maximum number of videos to fetch
+ * @returns fetched transcripts 
+ */
 async function fetchTranscriptWithFallback(videoIds, maxVideosToFetch = 3) {
   let combinedTranscripts = [];
   let fetchedCount = 0;
@@ -93,6 +105,13 @@ async function fetchTranscriptWithFallback(videoIds, maxVideosToFetch = 3) {
   }
   return combinedTranscripts.length > 0 ? combinedTranscripts : null;
 }
+
+/**
+ * 
+ * @param {string} transcript fetched transcript from youtube videos
+ * @param {string} personaName which person's transcript they were
+ * @returns string of answer given by our agent 
+ */
 
 async function summarizeTranscript(transcript, personaName) {
   if (!transcript) return '';
